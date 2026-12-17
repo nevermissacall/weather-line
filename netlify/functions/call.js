@@ -33,7 +33,7 @@ function clean(t) {
 }
 
 function gather(prompt, url) {
-  return '<Gather input="speech" action="' + url + '" method="POST" speechTimeout="auto" language="en-US">' +
+  return '<Gather input="speech" action="' + url + '" method="POST" speechTimeout="2" language="en-US">' +
     "<Say>" + clean(prompt) + "</Say></Gather>" +
     "<Say>I didn't hear anything. Goodbye.</Say><Hangup/>";
 }
